@@ -34,7 +34,7 @@ class Customer extends DefaultController
 {
     const CONFIG_MODEL_NAME         = 'Customer';
     const CONFIG_MODEL_PROVIDER     = Constants::MODULE_SLUG;
-    const CONFIG_SIDEBAR_GROUP      = 'Invoices &amp; Payments';
+    const CONFIG_SIDEBAR_GROUP      = 'Invoices & Payments';
     const CONFIG_SIDEBAR_ICON       = 'fa-credit-card';
     const CONFIG_PERMISSION_BROWSE  = Permission\Customer\Browse::class;
     const CONFIG_PERMISSION_CREATE  = Permission\Customer\Create::class;

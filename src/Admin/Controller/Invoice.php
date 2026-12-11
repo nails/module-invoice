@@ -82,7 +82,7 @@ class Invoice extends Base
         if (userHasPermission(Permission\Invoice\Browse::class)) {
             /** @var Nav $oNavGroup */
             $oNavGroup = Factory::factory('Nav', \Nails\Admin\Constants::MODULE_SLUG)
-                ->setLabel('Invoices &amp; Payments')
+                ->setLabel('Invoices & Payments')
                 ->setIcon('fa-credit-card')
                 ->addAction('Manage Invoices', 'index', [], 0);
         }
