@@ -116,7 +116,7 @@ class Customer extends DefaultController
         $oField
             ->setKey('addresses')
             ->setLabel('Addresses')
-            ->setFieldset('Addresses')
+            ->setTab('Addresses')
             ->setColumns([
                 'Details' => implode('', [
                     '<input type="hidden" name="addresses[{{index}}][id]" value="{{id}}">' .
